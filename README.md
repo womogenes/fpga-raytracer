@@ -8,7 +8,7 @@ This repo contains the source code for [@womogenes](https://github.com/womogenes
 Here's a test scene we made in Blender than flashed to the FPGA (it took about 24 minutes to render fully):
 
 <center>
-<img src="https://i.ibb.co/MkcVpLhx/fpga-knight.jpg">
+<img src="gallery/knight.png">
 </center>
 
 The core design is in SystemVerilog, though we have build files and tooling specifically for the [Nexys Video](https://digilent.com/reference/programmable-logic/nexys-video/start) board, which contains the Artix-7 FPGA with 13 Mbits of on-chip BRAM and 512 MB of DDR3 DRAM.
